@@ -31,30 +31,12 @@ Aplikasi catatan sederhana berbasis React Native + Expo dengan penyimpanan lokal
 - **Timestamp** — Setiap catatan menyimpan dan menampilkan tanggal pembuatan
 
 ---
+## 📱 Screenshots
 
-## 📸 Screenshot
-
-> **Catatan:** Ganti placeholder di bawah ini dengan screenshot asli dari HP kamu.
-
-### 1. Daftar Catatan (Light Mode)
-```
-[ Screenshot: daftar catatan dengan beberapa item, tombol tambah, dan search bar ]
-screenshots/daftar.jpeg
-```
-
-### 2. Fitur Level 2 — Edit & Dark Mode
-```
-[ Screenshot: modal edit sedang terbuka / tampilan dark mode aktif ]
-screenshots/edit.jpeg
-```
-
-### 3. Bukti Persistensi (Sebelum & Sesudah Tutup App)
-```
-[ Screenshot kiri: catatan sebelum app ditutup ]
-[ Screenshot kanan: catatan masih ada setelah app dibuka kembali ]
-screenshots/sebelum.jpeg
-screenshots/sesudah.jpeg
-```
+### Loading State
+| Edit | Daftar | Sebelum | Sesudah |
+|---|---|---|
+| ![Edit](screenshots/edit.jpeg) | ![Daftra](screenshots/daftar.jpeg) | ![Sebelum](screenshots/sebelum.jpeg) | ![Sesudah](screenshots/sesudah.jpeg) |
 
 ---
 
